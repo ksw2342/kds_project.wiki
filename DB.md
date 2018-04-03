@@ -1,14 +1,14 @@
-CREATE TABLE `point` (
-	`u_id` INT(11) NOT NULL,
-	`a_num` INT(11) NOT NULL,
-	`cardnum` BIGINT(20) NOT NULL,
-	`a_date` DATE NULL DEFAULT NULL,
-	`a_time` DATETIME NULL DEFAULT NULL,
-	`mem_store_num` INT(11) NOT NULL,
-	`division` INT(11) NOT NULL,
-	`point` INT(11) NOT NULL,
-	PRIMARY KEY (`a_num`)
-)
+CREATE TABLE POINT
+(
+    `U_ID`           INT(8)        NOT NULL, 
+    `APPROVAL_NUM`   INT(8)        NOT NULL, 
+    `APPROVAL_DATE`  DATE          NOT NULL, 
+    `APPROVAL_TIME`  DATETIME      NOT NULL, 
+    `STORE_NUM`      BIGINT        NOT NULL, 
+    `USED_POINT`     BIGINT        NOT NULL, 
+    `SALE_DIVISION`  VARCHAR(2)    NOT NULL, 
+    PRIMARY KEY (U_ID, APPROVAL_NUM)
+);
 
 create table user(
 u_id int primary key AUTO_INCREMENT,
